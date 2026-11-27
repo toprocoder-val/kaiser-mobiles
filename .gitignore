@@ -1,0 +1,20 @@
+config.php
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+# Protect database credentials
+config.php
+.env
+.env.*
+!.env.example
+
+# Ignore temporary files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/01_Kaiser_Mobiles/

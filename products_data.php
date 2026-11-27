@@ -1,0 +1,10 @@
+<?php
+$products = [
+    ['id' => 1, 'name' => 'iPhone 16 Pro', 'brand' => 'Apple', 'price' => 119900, 'category' => 'Flagship', 'tag' => 'Pro camera system', 'display' => '6.3-inch Super Retina XDR', 'chip' => 'A18 Pro', 'camera' => '48MP Fusion + Ultra Wide + Telephoto', 'battery' => 'All-day battery life', 'storage' => '256GB'],
+    ['id' => 2, 'name' => 'Samsung Galaxy S25 Ultra', 'brand' => 'Samsung', 'price' => 129999, 'category' => 'Flagship', 'tag' => 'Galaxy AI experience', 'display' => '6.9-inch Dynamic AMOLED 2X', 'chip' => 'Snapdragon 8 Elite', 'camera' => '200MP main camera system', 'battery' => 'All-day battery life', 'storage' => '256GB'],
+    ['id' => 3, 'name' => 'Google Pixel 9 Pro', 'brand' => 'Google', 'price' => 109999, 'category' => 'Camera', 'tag' => 'Google AI and photography', 'display' => '6.3-inch LTPO OLED', 'chip' => 'Google Tensor G4', 'camera' => '50MP triple rear camera', 'battery' => 'All-day battery life', 'storage' => '256GB'],
+    ['id' => 4, 'name' => 'OnePlus 13', 'brand' => 'OnePlus', 'price' => 69999, 'category' => 'Performance', 'tag' => 'Fast, fluid performance', 'display' => '6.82-inch QHD+ LTPO', 'chip' => 'Snapdragon 8 Elite', 'camera' => 'Hasselblad camera system', 'battery' => '6000mAh class battery', 'storage' => '256GB'],
+    ['id' => 5, 'name' => 'Nothing Phone (3a) Pro', 'brand' => 'Nothing', 'price' => 29999, 'category' => 'Mid-range', 'tag' => 'Distinctive transparent design', 'display' => '6.77-inch AMOLED', 'chip' => 'Snapdragon 7s Gen 3', 'camera' => '50MP triple camera', 'battery' => '5000mAh class battery', 'storage' => '128GB'],
+    ['id' => 6, 'name' => 'iPhone 16', 'brand' => 'Apple', 'price' => 79900, 'category' => 'Flagship', 'tag' => 'A powerful everyday iPhone', 'display' => '6.1-inch Super Retina XDR', 'chip' => 'A18', 'camera' => '48MP Fusion camera', 'battery' => 'All-day battery life', 'storage' => '128GB'],
+];
+function km_product(int $id, array $products): ?array { foreach ($products as $p) { if ($p['id'] === $id) return $p; } return null; }
